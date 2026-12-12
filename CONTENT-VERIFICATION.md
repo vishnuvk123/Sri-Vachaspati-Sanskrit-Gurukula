@@ -21,7 +21,7 @@ In accordance with strict content accuracy rules, no dates, institution details,
 - **Shariff Drama — Credits:** Source includes `ನಿಷ್ಠಿ ರುದ್ರಪ್ಪ` (playwright), `ನೇತಿ ರಘುರಾಮ` (director), and `ಬಸವರಾಜ ಬಿಸಲಹಳ್ಳಿ` (organiser). Confirm English transliterations.
 - **Devendra Role — Drama/Yakshagana Title:** While the brief noted an unclear drama title for Devendra, the source `.docx` explicitly states `ದೇವಿ ಮಹಾತ್ಮೆ ಯಕ್ಷಗಾನ ನೃತ್ಯದಲ್ಲಿ ದೇವೆಂದ್ರನಾಗಿ` (*Devi Mahatme Yakshagana Dance*, spelled `ದೇವೆಂದ್ರ` in source vs standard `ದೇವೇಂದ್ರ`). Confirm this title and spelling.
 - **Parashurama Role Spelling:** Source writes `ಪರುಶುರಾಮನಾಗಿ` (standard Kannada spelling is `ಪರಶುರಾಮ`).
-- **Short Film Title:** Source writes `ದ್ವಿಮುಖ ಕಿರು ಚಿತ್ರ ನಿರ್ಮಾಣ` (*Dwimukha* short film). Confirm Sri Vishwaroopa Acharya's exact role (producer, writer, director, or actor).
+- **Short Film Title:** Source writes `ದ್ವಿಮುಖ ಕಿರು ಚಿತ್ರ ನಿರ್ಮಾಣ` (*Dwimukha* short film). Supplied poster confirms `STORY & DIRECTION: SRI VISHWAROOPA ACHARYA` and YouTube link `https://youtu.be/yWK9fTTp5ls?si=EtvXV_E0IvoewP9d` (integrated).
 - **YourQuote / Rasyam Event:** Source line 46 reads `ರಾಸ್ಯಂ yourqote ವತಿಯಿಂದ ಶಿವಮೊಗ್ಗ ಬೆಂಗಳೂರು ಕವನ ವಾಚನ`. Confirm the exact organisation spelling (`ರಾಸ್ಯಂ` / `Rasyam` / `Rasya` and `YourQuote`).
 - **Rajendra Patil / Umashankar Pratishthana:** Source line 38 reads `ರಾಜೇಂದ್ರ ಪಾಟೀಲ್ ಅವರ ಉಮಾಶಂಕರ ಪ್ರತಿಷ್ಠಾನ ಭಾವಸಂಗಮ ಶಿವಮೊಗ್ಗ`. Confirm spelling and association.
 - **Vishwavani / Sampada Saalu:** Source line 50 reads `ವಿಶ್ವವಾಣಿ ಸಂಪದಸಾಲು`. Confirm whether *Sampada Saalu* is a column/supplement of *Vishwavani* or a separate publication.
@@ -30,19 +30,13 @@ In accordance with strict content accuracy rules, no dates, institution details,
 
 ## 3. Missing Contact & Domain Information
 - Official Email Address
-- Official Phone / WhatsApp Number
-- Official Social Media URLs (YouTube, Facebook, Instagram, X, etc.)
-- Exact Street / Gurukula Address in Ballari (if public display is desired)
+- Official Street Address & PIN Code for Sri Vachaspati Sanskrit Gurukula, Ballari (WhatsApp click-to-chat and YouTube channel `https://www.youtube.com/@VishwaroopaAcharya` are configured; Instagram remains pending)
 - Production Domain Name (needed to replace `https://example.com` in `public/robots.txt`, `public/sitemap.xml`, and canonical/OG metadata in `index.html` / `SeoHead.tsx`)
 
 ## 4. Required Photographs & Book Covers
-- High-resolution cover scans/photographs for:
-  - *Nigooda Alegalu* (`ನಿಗೂಢ ಅಲೆಗಳು`)
-  - *Vishwantaranga* (`ವಿಶ್ವಾಂತರಂಗ`)
-  - *Panchabhutagalu* (`ಪಂಚಭೂತಗಳು`)
-  - *Stotra Parijata* & Panchakam booklets (if printed)
+- High-resolution cover scan/photograph for *Panchabhutagalu* (`ಪಂಚಭೂತಗಳು`) — (*Nigooda Alegalu*, *Vishwantaranga*, *Stotra Parijata* sample pages, *Dwimukha* poster, and *Vasantha Samskrita Shibira 2026* press clipping have been supplied and integrated)
 - Convocation / Governor Gold Medal ceremony photograph
 - Award & felicitation photographs (all 10 recognitions)
-- Theatre & Yakshagana performance photographs (*Shariff*, *Partha Sarathya*, *Vidhi Vilasa*, *Devi Mahatme*, *Swarajya Sankalpam*, *Dwimukha*)
+- Live stage & Yakshagana performance photographs (*Shariff*, *Partha Sarathya*, *Vidhi Vilasa*, *Devi Mahatme*, *Swarajya Sankalpam*)
 - Kavi Goshthi, radio (92.7 BIG FM / 90.8 FM Panchajanya), and television (*Namma Nakshatra TV*) photographs
-- High-resolution portrait photograph (to complement the supplied WhatsApp portrait) and social sharing Open Graph image (`1200x630`)
+- Dedicated Open Graph social sharing image (`1200x630`)

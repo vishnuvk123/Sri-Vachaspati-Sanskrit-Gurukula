@@ -26,7 +26,6 @@ export const GurukulaEmblem: React.FC<GurukulaEmblemProps> = ({
     <img
       src="/images/vachaspati-gurukula-emblem.jpg"
       alt={altText}
-      loading="lazy"
       decoding="async"
       className={`${SIZE_CLASSES[size]} h-auto aspect-[4/3] object-contain bg-[#F5EFDF] select-none shrink-0 ${className}`}
     />

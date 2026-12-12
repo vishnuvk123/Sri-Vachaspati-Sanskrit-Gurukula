@@ -140,9 +140,10 @@ export const THEATRE_WORKS: TheatreWork[] = [
     },
     category: 'production',
     roleOrContext: {
-      kn: 'ಕಿರು ಚಿತ್ರ ನಿರ್ಮಾಣದಲ್ಲಿ ಕೊಡುಗೆ',
-      en: 'Short-Film Production Contribution',
+      kn: 'ಕಥೆ, ನಿರ್ದೇಶನ ಮತ್ತು ನಿರ್ಮಾಣ ಕೊಡುಗೆ — ಶ್ರೀ ವಿಶ್ವರೂಪ ಆಚಾರ್ಯ',
+      en: 'Story, Direction & Production — Sri Vishwaroopa Acharya',
     },
-    needsVerification: true,
+    posterImage: '/images/dwimukha-poster.jpg',
+    videoUrl: 'https://youtu.be/yWK9fTTp5ls?si=EtvXV_E0IvoewP9d',
   },
 ];

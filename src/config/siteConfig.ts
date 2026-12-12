@@ -25,6 +25,8 @@ export interface SiteConfig {
     /** Populate with a verified Google Maps embed iframe URL only when available */
     googleMapsEmbedUrl: string;
   };
+  gurukulaYoutubeUrl: string;
+  dwimukhaYoutubeUrl: string;
   developerCredit: {
     brandName: string;
     websiteUrl: string;
@@ -43,8 +45,7 @@ export const SITE_CONFIG: SiteConfig = {
   },
   social: {
     youtube: {
-      // Replace with verified YouTube channel URL (e.g. 'https://www.youtube.com/@handle') to display the icon
-      url: '',
+      url: 'https://www.youtube.com/@VishwaroopaAcharya',
       label: { kn: 'ಯೂಟ್ಯೂಬ್', en: 'YouTube' },
     },
     instagram: {
@@ -71,6 +72,8 @@ export const SITE_CONFIG: SiteConfig = {
     googleMapsUrl: '',
     googleMapsEmbedUrl: '',
   },
+  gurukulaYoutubeUrl: 'https://www.youtube.com/@VishwaroopaAcharya',
+  dwimukhaYoutubeUrl: 'https://youtu.be/yWK9fTTp5ls?si=EtvXV_E0IvoewP9d',
   developerCredit: {
     brandName: 'Radhe IT Networks',
     websiteUrl: 'https://www.radheitnetworks.com/',

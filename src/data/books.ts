@@ -24,6 +24,7 @@ export const PUBLISHED_BOOKS: BookItem[] = [
       en: 'Published Book',
     },
     type: 'book',
+    coverImage: '/images/nigooda-alegalu-cover.jpg',
   },
   {
     id: 'vishwantaranga',
@@ -48,6 +49,7 @@ export const PUBLISHED_BOOKS: BookItem[] = [
       en: 'Published Book',
     },
     type: 'book',
+    coverImage: '/images/vishwantaranga-cover.jpg',
   },
   {
     id: 'panchabhutagalu',
@@ -150,6 +152,7 @@ export const SANSKRIT_COMPOSITIONS: SanskritComposition[] = [
       kn: 'ಅನುಷ್ಟುಪ್ ಛಂದಸ್ಸಿನಲ್ಲಿ ರಚಿತವಾದ ವಿವಿಧ ಸಂಸ್ಕೃತ ಶ್ಲೋಕಗಳು ಮತ್ತು ಸ್ತೋತ್ರಗಳ ಸಂಗ್ರಹ.',
       en: 'A collection of Sanskrit verses and devotional hymns composed in classical Anushtup meter.',
     },
+    sampleImage: '/images/stotra-parijata-pages.jpg',
   },
 ];
 

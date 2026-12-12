@@ -1,13 +1,16 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { motion } from 'motion/react';
-import { Clapperboard, Drama, Film, Camera } from 'lucide-react';
+import { Clapperboard, Drama, Expand, ExternalLink, Film, Youtube } from 'lucide-react';
 import { useLanguage } from '../../hooks/useLanguage';
 import { THEATRE_WORKS } from '../../data/theatre';
+import type { GalleryItem } from '../../types/portfolio';
 import { SectionHeading } from '../../components/SectionHeading/SectionHeading';
 import { SectionBorderTransition } from '../../components/Ornament/IndianOrnament';
+import { ImageLightbox } from '../../components/ImageLightbox/ImageLightbox';
 
 export const TheatreSection: React.FC = () => {
   const { t, pick } = useLanguage();
+  const [previewItem, setPreviewItem] = useState<GalleryItem | null>(null);
 
   const acting = THEATRE_WORKS.filter((w) => w.category === 'acting');
   const directing = THEATRE_WORKS.filter((w) => w.category === 'directing');
@@ -97,13 +100,13 @@ export const TheatreSection: React.FC = () => {
               </ul>
             </motion.div>
 
-            {/* Production */}
+            {/* Dwimukha Short Film Production with Poster & YouTube Link */}
             <motion.div
               initial={{ opacity: 0.92, y: 10 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 'some' }}
               transition={{ duration: 0.55, delay: 0.14 }}
-              className="rounded-2xl border border-[#C6A15B]/50 bg-[#281713] p-6 sm:p-7 text-[#FCFAF5]"
+              className="rounded-2xl border border-[#C6A15B]/55 bg-[#281713] p-6 sm:p-7 text-[#FCFAF5] shadow-lg"
             >
               <div className="flex items-center gap-3 mb-4">
                 <span className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#C6A15B]/45 bg-[#1D0F0C] text-[#DFC388]">
@@ -113,28 +116,63 @@ export const TheatreSection: React.FC = () => {
                   {t.theatre.productionTitle}
                 </h3>
               </div>
+
               {production.map((item) => (
-                <div key={item.id}>
-                  <p className="font-editorial text-xl font-medium text-[#DFC388]">
-                    {pick(item.title)}
-                  </p>
-                  <p className="mt-1 text-sm text-[#F5EFDF]/85">
-                    {pick(item.roleOrContext)}
-                  </p>
+                <div key={item.id} className="space-y-4">
+                  {item.posterImage && (
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setPreviewItem({
+                          id: item.id,
+                          category: 'theatre',
+                          title: item.title,
+                          caption: item.roleOrContext,
+                          image: item.posterImage,
+                          isPlaceholder: false,
+                        })
+                      }
+                      className="group relative w-full overflow-hidden rounded-xl border border-[#C6A15B]/50 bg-[#1D0F0C] cursor-pointer block"
+                    >
+                      <img
+                        src={item.posterImage}
+                        alt={pick(item.title)}
+                        loading="lazy"
+                        className="w-full aspect-video object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                      />
+                      <span
+                        aria-hidden="true"
+                        className="absolute bottom-2.5 right-2.5 flex h-8 w-8 items-center justify-center rounded-full bg-[#1D0F0C]/85 text-[#DFC388] border border-[#C6A15B]/50"
+                      >
+                        <Expand className="h-4 w-4" />
+                      </span>
+                    </button>
+                  )}
+
+                  <div>
+                    <p className="font-editorial text-xl sm:text-2xl font-semibold text-[#DFC388]">
+                      {pick(item.title)}
+                    </p>
+                    <p className="mt-1 text-sm text-[#F5EFDF]/85 leading-relaxed">
+                      {pick(item.roleOrContext)}
+                    </p>
+                  </div>
+
+                  {item.videoUrl && (
+                    <a
+                      href={item.videoUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-[#C6A15B] px-5 py-2.5 text-sm font-semibold text-[#281713] hover:bg-[#DFC388] transition-colors"
+                    >
+                      <Youtube className="h-4 w-4 shrink-0" aria-hidden="true" />
+                      <span>{t.theatre.watchFilmButton}</span>
+                      <ExternalLink className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                    </a>
+                  )}
                 </div>
               ))}
             </motion.div>
-
-            {/* Performance Photograph Placeholder */}
-            <div className="rounded-2xl border border-dashed border-[#C6A15B]/60 bg-[#FCFAF5]/80 p-6 text-center">
-              <Camera className="mx-auto h-7 w-7 text-[#7F5F26] mb-2" aria-hidden="true" />
-              <h4 className="font-editorial text-lg font-semibold text-[#281713]">
-                {t.theatre.galleryPlaceholderTitle}
-              </h4>
-              <p className="mt-1 text-xs sm:text-sm text-[#545550]">
-                {t.theatre.galleryPlaceholderText}
-              </p>
-            </div>
           </div>
         </div>
       </div>
@@ -142,6 +180,8 @@ export const TheatreSection: React.FC = () => {
       <div className="mt-20 sm:mt-24 -mb-20 sm:-mb-24 lg:-mb-28">
         <SectionBorderTransition />
       </div>
+
+      <ImageLightbox item={previewItem} onClose={() => setPreviewItem(null)} />
     </section>
   );
 };

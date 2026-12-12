@@ -36,6 +36,7 @@ export interface BookItem {
   description: BilingualText;
   status: BilingualText;
   type: 'book' | 'research';
+  coverImage?: string;
 }
 
 export interface SanskritComposition {
@@ -43,6 +44,7 @@ export interface SanskritComposition {
   title: BilingualText;
   meter: BilingualText;
   description: BilingualText;
+  sampleImage?: string;
 }
 
 export interface ShortStoryItem {
@@ -58,6 +60,8 @@ export interface TheatreWork {
   roleOrContext: BilingualText;
   credits?: BilingualText;
   needsVerification?: boolean;
+  posterImage?: string;
+  videoUrl?: string;
 }
 
 export interface MediaBroadcast {

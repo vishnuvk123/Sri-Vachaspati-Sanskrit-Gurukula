@@ -1,7 +1,8 @@
 import React from 'react';
 import { motion } from 'motion/react';
-import { BookOpenCheck, Flame, Landmark, PenTool, MapPin } from 'lucide-react';
+import { BookOpenCheck, ExternalLink, Flame, Landmark, PenTool, MapPin, Youtube } from 'lucide-react';
 import { useLanguage } from '../../hooks/useLanguage';
+import { SITE_CONFIG } from '../../config/siteConfig';
 import { CAREER_ROLES } from '../../data/career';
 import { SectionHeading } from '../../components/SectionHeading/SectionHeading';
 import { GurukulaEmblem } from '../../components/GurukulaEmblem/GurukulaEmblem';
@@ -68,11 +69,25 @@ export const CareerSection: React.FC = () => {
                 </div>
 
                 {role.category === 'institution' && (
-                  <div className="mt-6 pt-5 border-t border-[#C6A15B]/30 flex items-center gap-4">
-                    <GurukulaEmblem size="md" />
-                    <p className="text-xs sm:text-sm text-[#545550] font-medium leading-relaxed">
-                      {t.about.gurukulaTitle}
-                    </p>
+                  <div className="mt-6 pt-5 border-t border-[#C6A15B]/30 flex flex-wrap items-center justify-between gap-4">
+                    <div className="flex items-center gap-4">
+                      <GurukulaEmblem size="md" />
+                      <div>
+                        <p className="text-xs sm:text-sm text-[#545550] font-medium leading-relaxed">
+                          {t.about.gurukulaTitle}
+                        </p>
+                        <a
+                          href={SITE_CONFIG.gurukulaYoutubeUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-[#7F5F26] hover:text-[#281713] underline underline-offset-4 decoration-[#C6A15B]"
+                        >
+                          <Youtube className="h-3.5 w-3.5" aria-hidden="true" />
+                          <span>{t.about.gurukulaYoutubeButton}</span>
+                          <ExternalLink className="h-3 w-3" aria-hidden="true" />
+                        </a>
+                      </div>
+                    </div>
                   </div>
                 )}
               </motion.article>

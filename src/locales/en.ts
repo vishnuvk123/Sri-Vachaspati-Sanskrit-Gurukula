@@ -38,6 +38,7 @@ export const en = {
     gurukulaTitle: 'Sri Vachaspati Sanskrit Gurukula, Ballari',
     gurukulaSubtitle: 'Centre for Sanskrit & Vedic Learning',
     gurukulaNote: 'Emblem of Sri Vachaspati Sanskrit Gurukula in Ballari, founded by Sri Vishwaroopa Acharya to preserve and impart traditional Sanskrit education, shloka recitation, and classical Indian heritage.',
+    gurukulaYoutubeButton: 'Visit Gurukula YouTube Channel',
   },
   education: {
     eyebrow: 'Academic Journey',
@@ -60,6 +61,8 @@ export const en = {
     sanskritHeading: 'Sanskrit Compositions & Stotras',
     storiesHeading: 'Popular Kannada Short Stories',
     coverPlaceholderNote: 'Original book cover awaited',
+    viewCoverButton: 'View Full Book Cover',
+    viewSampleButton: 'View Sample Pages',
   },
   theatre: {
     eyebrow: 'Stage & Screen',
@@ -68,6 +71,7 @@ export const en = {
     actingTitle: 'Stage Acting & Portrayals',
     directingTitle: 'Short Plays Directed (for Jnanamrutha College Students)',
     productionTitle: 'Short-Film Production',
+    watchFilmButton: 'Watch Short Film on YouTube',
     galleryPlaceholderTitle: 'Performance Photograph Archive',
     galleryPlaceholderText: 'Original photographs from stage plays and Yakshagana performances will be added once supplied.',
   },
@@ -79,6 +83,8 @@ export const en = {
     eventsTitle: 'Literary Gatherings & Kavi Goshthis',
     pressTitle: 'Newspapers & Periodicals',
     pressNote: 'Listed directly from the biographical record; external URLs are intentionally omitted until verified.',
+    shibiraFeatureTitle: 'Vasantha Samskrita Shibira 2026 — Press Feature',
+    shibiraFeatureText: 'Published report on Vasantha Samskrita Shibira 2026 co-organised with Sri Vachaspati Sanskrit Gurukula, Ballari (click to view full clipping).',
   },
   awards: {
     eyebrow: 'Honours & Recognition',

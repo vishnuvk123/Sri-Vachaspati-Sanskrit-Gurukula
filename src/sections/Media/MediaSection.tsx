@@ -1,16 +1,36 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { motion } from 'motion/react';
-import { Mic2, Newspaper, Radio, Tv, MapPin } from 'lucide-react';
+import { Expand, Mic2, Newspaper, Radio, Tv, MapPin } from 'lucide-react';
 import { useLanguage } from '../../hooks/useLanguage';
 import {
   LITERARY_EVENTS,
   MEDIA_BROADCASTS,
   NEWSPAPER_APPEARANCES,
 } from '../../data/media';
+import type { GalleryItem } from '../../types/portfolio';
 import { SectionHeading } from '../../components/SectionHeading/SectionHeading';
+import { ImageLightbox } from '../../components/ImageLightbox/ImageLightbox';
 
 export const MediaSection: React.FC = () => {
   const { t, pick } = useLanguage();
+  const [previewItem, setPreviewItem] = useState<GalleryItem | null>(null);
+
+  const openShibiraFeature = () => {
+    setPreviewItem({
+      id: 'vasantha-samskrita-shibira-2026',
+      category: 'media',
+      title: {
+        kn: 'ವಸಂತ ಸಂಸ್ಕೃತ ಶಿಬಿರ 2026 — ಪತ್ರಿಕಾ ವರದಿ',
+        en: 'Vasantha Samskrita Shibira 2026 — Press Feature',
+      },
+      caption: {
+        kn: 'ಶ್ರೀ ವಾಚಸ್ಪತಿ ಸಂಸ್ಕೃತ ಗುರುಕುಲ, ಸಂಸ್ಕೃತ ಭಾರತಿ ಮತ್ತು ವಿಶ್ವ ಬ್ರಾಹ್ಮಣ ವೈದಿಕ ಪ್ರತಿಷ್ಠಾನ ಟ್ರಸ್ಟ್ ಸಹಯೋಗದ ವಸಂತ ಸಂಸ್ಕೃತ ಶಿಬಿರ 2026.',
+        en: 'Press report on Vasantha Samskrita Shibira 2026 co-organised with Sri Vachaspati Sanskrit Gurukula, Ballari.',
+      },
+      image: '/images/vasantha-samskrita-shibira-2026.jpg',
+      isPlaceholder: false,
+    });
+  };
 
   return (
     <section id="media" className="relative py-20 sm:py-24 lg:py-28 bg-[#FCFAF5] manuscript-texture">
@@ -109,35 +129,70 @@ export const MediaSection: React.FC = () => {
             </div>
           </div>
 
-          {/* Newspapers & Periodicals */}
+          {/* Newspapers & Periodicals + Vasantha Samskrita Shibira 2026 Feature */}
           <div className="lg:col-span-4 flex flex-col">
             <h3 className="font-editorial text-2xl sm:text-3xl font-semibold text-[#281713] mb-6 flex items-center gap-3">
               <Newspaper className="h-5 w-5 text-[#7F5F26]" aria-hidden="true" />
               <span>{t.media.pressTitle}</span>
             </h3>
 
-            <div className="rounded-2xl border border-[#C6A15B]/40 bg-[#F5EFDF] p-6 flex-1 flex flex-col justify-between">
-              <ul className="divide-y divide-[#C6A15B]/25">
-                {NEWSPAPER_APPEARANCES.map((paper) => (
-                  <li key={paper.id} className="py-3.5 first:pt-0 last:pb-0 flex items-center justify-between gap-3">
-                    <span className="font-editorial text-lg font-medium text-[#281713]">
-                      {pick(paper.name)}
-                    </span>
-                    {paper.location && (
-                      <span className="text-xs font-semibold text-[#7F5F26] shrink-0">
-                        {pick(paper.location)}
+            <div className="rounded-2xl border border-[#C6A15B]/40 bg-[#F5EFDF] p-6 flex-1 flex flex-col justify-between gap-6">
+              <div>
+                <ul className="divide-y divide-[#C6A15B]/25">
+                  {NEWSPAPER_APPEARANCES.map((paper) => (
+                    <li
+                      key={paper.id}
+                      className="py-3 first:pt-0 last:pb-0 flex items-center justify-between gap-3"
+                    >
+                      <span className="font-editorial text-lg font-medium text-[#281713]">
+                        {pick(paper.name)}
                       </span>
-                    )}
-                  </li>
-                ))}
-              </ul>
-              <p className="mt-6 pt-4 border-t border-[#C6A15B]/30 text-xs text-[#545550] leading-relaxed">
-                {t.media.pressNote}
-              </p>
+                      {paper.location && (
+                        <span className="text-xs font-semibold text-[#7F5F26] shrink-0">
+                          {pick(paper.location)}
+                        </span>
+                      )}
+                    </li>
+                  ))}
+                </ul>
+                <p className="mt-4 pt-3 border-t border-[#C6A15B]/30 text-xs text-[#545550] leading-relaxed">
+                  {t.media.pressNote}
+                </p>
+              </div>
+
+              {/* Press Clipping: Vasantha Samskrita Shibira 2026 */}
+              <button
+                type="button"
+                onClick={openShibiraFeature}
+                className="group text-left rounded-xl border border-[#C6A15B]/50 bg-[#FCFAF5] p-3 hover:border-[#281713] transition-colors cursor-pointer"
+              >
+                <div className="relative overflow-hidden rounded-lg border border-[#C6A15B]/35 aspect-[4/3] bg-white mb-3">
+                  <img
+                    src="/images/vasantha-samskrita-shibira-2026.jpg"
+                    alt={t.media.shibiraFeatureTitle}
+                    loading="lazy"
+                    className="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.03]"
+                  />
+                  <span
+                    aria-hidden="true"
+                    className="absolute bottom-2 right-2 flex h-7 w-7 items-center justify-center rounded-full bg-[#281713]/85 text-[#DFC388]"
+                  >
+                    <Expand className="h-3.5 w-3.5" />
+                  </span>
+                </div>
+                <p className="font-editorial text-base font-semibold text-[#281713]">
+                  {t.media.shibiraFeatureTitle}
+                </p>
+                <p className="mt-1 text-xs text-[#545550] leading-relaxed">
+                  {t.media.shibiraFeatureText}
+                </p>
+              </button>
             </div>
           </div>
         </div>
       </div>
+
+      <ImageLightbox item={previewItem} onClose={() => setPreviewItem(null)} />
     </section>
   );
 };

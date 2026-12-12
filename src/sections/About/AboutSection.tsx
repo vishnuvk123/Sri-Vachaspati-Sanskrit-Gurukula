@@ -1,7 +1,8 @@
 import React from 'react';
 import { motion } from 'motion/react';
-import { Calendar, MapPin, UserCheck, Users } from 'lucide-react';
+import { Calendar, ExternalLink, MapPin, UserCheck, Users, Youtube } from 'lucide-react';
 import { useLanguage } from '../../hooks/useLanguage';
+import { SITE_CONFIG } from '../../config/siteConfig';
 import { PROFILE_DATA } from '../../data/profile';
 import { SectionHeading } from '../../components/SectionHeading/SectionHeading';
 import { ManuscriptCorner, SectionBorderTransition } from '../../components/Ornament/IndianOrnament';
@@ -157,6 +158,18 @@ export const AboutSection: React.FC = () => {
               <p className="mt-3 text-sm sm:text-base text-[#292B28] leading-relaxed max-w-2xl">
                 {t.about.gurukulaNote}
               </p>
+              <div className="mt-4">
+                <a
+                  href={SITE_CONFIG.gurukulaYoutubeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border border-[#C6A15B]/75 bg-[#281713] px-5 py-2.5 text-xs sm:text-sm font-medium text-[#DFC388] hover:bg-[#3A221C] hover:text-[#FCFAF5] transition-colors"
+                >
+                  <Youtube className="h-4 w-4 text-[#C6A15B]" aria-hidden="true" />
+                  <span>{t.about.gurukulaYoutubeButton}</span>
+                  <ExternalLink className="h-3.5 w-3.5 opacity-80" aria-hidden="true" />
+                </a>
+              </div>
             </div>
           </div>
         </motion.div>
