@@ -57,8 +57,7 @@ export const SeoHead: React.FC = () => {
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={t.meta.title} />
       <meta name="twitter:description" content={t.meta.description} />
-      {/* Replace canonical href with the verified production domain before public launch */}
-      <link rel="canonical" href="https://example.com/" />
+      <link rel="canonical" href="https://www.vishwaroopaacharya.com/" />
       <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
     </Helmet>
   );
